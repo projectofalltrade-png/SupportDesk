@@ -1,0 +1,8 @@
+{
+  "app_name": "SupportDesk",
+  "app_id": "com.supportdesk.app",
+  "company_name": "SupportDesk",
+  "icon_path": "rebrand/assets/icon.png",
+  "rendezvous_server": "",
+  "rs_pub_key": ""
+}
